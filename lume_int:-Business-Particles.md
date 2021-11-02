@@ -1,0 +1,1 @@
+lume_int: Business Particles is a thin client firmware for the lume_int virtual chipset. It is distributed as a package natively in the Beamology Shell CLI and is used to boost preparation rendering extensibility.
