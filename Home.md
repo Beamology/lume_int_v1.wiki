@@ -6,7 +6,7 @@ LUMEINT: Log Usage Meter Event Integer (lume_int)
 Declared variable used as a client server prompt event for large array and batch processing. Extensibility functions may be installed using the prompt, used to parse voluminous parameter data consumed during render logging of beam trace reports. lume_int is native inside the Beamology Shell CLI and can use all of its public facing libraries. The variable compiles render data for math functions, financial technology functions, hardware descriptive markup functions, 3D polygonal model functions and processing CD/CI pipeline data.
 
 # lume_int  
-##     1. Signing on to lume_int (vis Nucleus CLI)
+##     1. Signing on to lume_int (via Nucleus CLI)
 ###         a. Beamplan Login
 ### b. Renderer Selection
 ###         c. Allocated Lumeint Executables
