@@ -10,7 +10,7 @@ Declared variable used as a client server prompt event for large array and batch
 ###         a. Beamplan Login
 ### b. Renderer Selection
 ###         c. Allocated Lumeint Executables
-Lumeint Executables are virtual appliances used to process lume_int parameters. Also known as an ED-C2, the default executables are sector specific to 7-13 specification. They measure the line item of Daytrade Script documents.
+Lumeint Executables are virtual appliances used to process lume_int parameters. Also known as an ED-C2, the default executables are sector specific to one (single) or more (serial) 0 7-13 specification. They measure the line item of Daytrade Script documents.
 ###         d. Numbermaiden Contract Number
 ###         e. Declaration Platform Type (small cap / large cap)
 ###         f. Operator License Number
