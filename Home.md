@@ -10,7 +10,7 @@ Declared variable used as a client server prompt event for large array and batch
 ###         a. Beamplan Login
 ### b. Renderer Selection
 ###         c. Allocated Lumeint Executables
-#### Lumeint Executables are virtual appliances used to process lume_int parameters. They measure the line item of Daytrade Script documents.
+Lumeint Executables are virtual appliances used to process lume_int parameters. They measure the line item of Daytrade Script documents.
 ###         d. Numbermaiden Contract Number
 ###         e. Declaration Platform Type (small cap / large cap)
 ###         f. Operator License Number
