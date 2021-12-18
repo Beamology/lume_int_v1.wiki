@@ -8,3 +8,4 @@ Declarations are used to change the state of either the particle or the entire e
 The electroplate is generally a snapshot of the new billfold's template. This is called algolithography; the schematic instruction set of embedded particle systems. Particles may be rendered singular or serial (preparations) and compile  nanocontroller level lumeints to populate semicom contracts. This is called particle fabrication. Once a contract has been executed, the snapshot is updated and the electroplate is rebalanced.
 ## Node Pipelines and Preparation Embedded Systems
 ## Deploying Business Particles using lume_int
+## Orderfiche Documents and the _lume_int Symbol Library
